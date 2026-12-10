@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>About - Taste of Vietnam</title>
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+	<style>
+		/* Custom Theme Colors */
+		body {
+			background: #e8f1f2 !important;
+		}
+		body > .header > div img {
+			max-height: 75px !important;
+			width: auto !important;
+			display: block !important;
+		}
+		.body > div:first-child > .header {
+			background-color: #2c5e4f !important;
+		}
+		.body > div:first-child > .header ul li a {
+			color: #ffffff !important;
+		}
+		.body > div:first-child > .header ul li.current a,
+		.body > div:first-child > .header ul li a:hover {
+			background-color: #d84315 !important;
+			color: #ffffff !important;
+		}
+		/* About Card Styling */
+		.about-card {
+			background-color: #ffffff !important;
+			border-radius: 6px !important;
+			padding: 18px !important;
+			margin-bottom: 16px !important;
+			border-left: 4px solid #2c5e4f !important;
+			height: auto !important;
+			overflow: visible !important;
+		}
+		.about-card h2 {
+			color: #2c5e4f !important;
+			margin: 0 0 8px 0 !important;
+			font-size: 19px !important;
+		}
+		.about-card p {
+			margin: 0 !important;
+			font-size: 13.5px !important;
+			line-height: 1.6 !important;
+			color: #333333 !important;
+		}
+	</style>
+</head>
+<body>
+	<!-- Header Section -->
+	<div class="header">
+		<div>
+			<a href="index.html"><img src="images/logo.png" alt="Taste of Vietnam Logo"></a>
+		</div>
+		<form action="recipes.html">
+			<input type="text" value="Search Vietnamese Recipes..." id="search" onfocus="this.value='';" onblur="if(this.value==''){this.value='Search Vietnamese Recipes...';}">
+			<input type="submit" value="" id="searchbtn">
+		</form>
+	</div>
+
+	<!-- Body Section -->
+	<div class="body">
+		<div>
+			<!-- Navigation Menu -->
+			<div class="header">
+				<ul>
+					<li>
+						<a href="index.html">Home</a>
+					</li>
+					<li>
+						<a href="recipes.html">A to Z Recipes</a>
+					</li>
+					<li>
+						<a href="featured.html">Featured Recipes</a>
+					</li>
+					<li>
+						<a href="videos.html">Videos</a>
+					</li>
+					<li class="current">
+						<a href="about.html">About</a>
+					</li>
+					<li>
+						<a href="blog.html">Blog</a>
+					</li>
+				</ul>
+			</div>
+
+			<!-- Main About Content -->
+			<div class="body">
+				<div id="content">
+					<div>
+						<div class="about-card">
+							<h2>About Taste of Vietnam</h2>
+							<p>
+								<strong>Taste of Vietnam</strong> is an educational web project created to introduce international readers to authentic Vietnamese recipes, cooking techniques, and culinary traditions. From everyday street food like <em>Banh Mi</em> and <em>Bun Cha</em> to festive family trays, our goal is to celebrate the harmony of fresh herbs, balanced spices, and shared meals.
+							</p>
+						</div>
+
+						<div class="about-card">
+							<h2>Project &amp; Course Information</h2>
+							<p>
+								<strong>Creator:</strong> Pham Thu Huong (First-Year Undergraduate, Digital Business &amp; Innovation)<br>
+								<strong>University:</strong> Tokyo International University (TIU)<br>
+								<strong>Course:</strong> Introduction to Informatics &amp; Computing (Fall 2026)<br>
+								<strong>Technologies Used:</strong> HTML5, Custom CSS3 Theme Overrides, Embedded HTML5 Video, and Interactive JavaScript.
+							</p>
+						</div>
+
+						<div class="about-card">
+							<h2>Template Attribution &amp; Customization</h2>
+							<p>
+								This website was customized from the open-source layout at 
+								<a href="https://freewebsitetemplates.com/preview/cookingrecipewebtemplate/index.html" target="_blank" style="color: #d84315;">Free Website Templates - Cooking Recipe Web Template</a>. 
+								All visual branding, color palette (#e8f1f2 background, #2c5e4f forest green navigation, and #d84315 terracotta accents), recipes, culinary photography, videos, and interactive JavaScript features were redesigned specifically for Vietnamese food culture.
+							</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- Right Sidebar -->
+		<div>
+			<div>
+				<h3>Cooking Video</h3>
+				<a href="videos.html">
+					<video width="220" height="145" muted loop autoplay playsinline style="object-fit: cover; border-radius: 4px; display: block;">
+						<source src="images/cooking-process.mp4" type="video/mp4">
+					</video>
+				</a>
+				<span><a href="videos.html">Crispy Banh Xeo Preparation</a></span>
+			</div>
+
+			<div>
+				<h3>Signature Dishes</h3>
+				<ul id="featured">
+					<li>
+						<a href="featured.html"><img src="images/hanoi-bun-cha.jpg" alt="Hanoi Bun Cha" width="80" height="80" style="object-fit: cover;"></a>
+						<div>
+							<h2><a href="featured.html">Hanoi Bun Cha</a></h2>
+							<span>Charcoal-grilled pork &amp; vermicelli</span>
+						</div>
+					</li>
+					<li>
+						<a href="recipes.html"><img src="images/fresh-spring-rolls.png" alt="Fresh Spring Rolls" width="80" height="80" style="object-fit: cover;"></a>
+						<div>
+							<h2><a href="recipes.html">Goi Cuon</a></h2>
+							<span>Fresh shrimp &amp; pork spring rolls</span>
+						</div>
+					</li>
+					<li>
+						<a href="recipes.html"><img src="images/vietnamese-banh-mi.jpg" alt="Vietnamese Banh Mi" width="80" height="80" style="object-fit: cover;"></a>
+						<div>
+							<h2><a href="recipes.html">Banh Mi Thit</a></h2>
+							<span>Crispy Vietnamese baguette</span>
+						</div>
+					</li>
+				</ul>
+			</div>
+
+			<div style="background-color: #ffffff; padding: 12px; border-radius: 6px; border-left: 4px solid #2c5e4f; margin-top: 10px;">
+	<h3 style="margin-top: 0; color: #2c5e4f;">Project Creator</h3>
+	<p style="font-size: 12.5px; line-height: 1.55; color: #333333; margin: 6px 0 0 0;">
+		<strong>Pham Thu Huong</strong><br>
+		1st-Year Student (2026)<br>
+		Digital Business &amp; Innovation<br>
+		School of Economics, TIU<br>
+		<span style="color: #d84315; font-weight: bold;">Informatics &amp; Computing</span>
+	</p>
+</div>
+		</div>
+	</div>
+
+	<!-- Footer Section -->
+	<div class="footer">
+		<div>
+			<p>
+				&copy; 2026 Taste of Vietnam | Student ID: <strong>26224555</strong> - <strong>Pham Thu Huong</strong> (Digital Business &amp; Innovation, TIU). All Rights Reserved.
+			</p>
+		</div>
+	</div>
+</body>
+</html>  
