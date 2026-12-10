@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Cooking Videos - Taste of Vietnam</title>
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+	<style>
+		/* Custom Theme Colors */
+		body {
+			background: #e8f1f2 !important;
+		}
+		body > .header > div img {
+			max-height: 75px !important;
+			width: auto !important;
+			display: block !important;
+		}
+		.body > div:first-child > .header {
+			background-color: #2c5e4f !important;
+		}
+		.body > div:first-child > .header ul li a {
+			color: #ffffff !important;
+		}
+		.body > div:first-child > .header ul li.current a,
+		.body > div:first-child > .header ul li a:hover {
+			background-color: #d84315 !important;
+			color: #ffffff !important;
+		}
+		/* Fix Video Cards Height, Text Visibility & 16:9 Aspect Ratio */
+		#content ul {
+			padding: 0 !important;
+		}
+		#content ul li {
+			background-color: #ffffff !important;
+			border-radius: 6px !important;
+			padding: 16px !important;
+			margin-bottom: 20px !important;
+			border-left: 4px solid #d84315 !important;
+			height: auto !important;
+			overflow: visible !important;
+		}
+		#content ul li h2 {
+			margin: 0 0 8px 0 !important;
+		}
+		#content ul li h2 a {
+			color: #2c5e4f !important;
+			font-size: 18px !important;
+			text-decoration: none !important;
+		}
+		#content ul li p {
+			display: block !important;
+			position: static !important;
+			width: 100% !important;
+			height: auto !important;
+			margin: 0 0 12px 0 !important;
+			padding: 0 !important;
+			font-size: 13.5px !important;
+			line-height: 1.5 !important;
+			color: #444444 !important;
+		}
+		#content ul li video {
+			width: 100% !important;
+			height: 345px !important;
+			object-fit: contain !important;
+			border-radius: 6px !important;
+			display: block !important;
+			background-color: #111111 !important;
+		}
+	</style>
+</head>
+<body>
+	<!-- Header Section -->
+	<div class="header">
+		<div>
+			<a href="index.html"><img src="images/logo.png" alt="Taste of Vietnam Logo"></a>
+		</div>
+		<form action="recipes.html">
+			<input type="text" value="Search Vietnamese Recipes..." id="search" onfocus="this.value='';" onblur="if(this.value==''){this.value='Search Vietnamese Recipes...';}">
+			<input type="submit" value="" id="searchbtn">
+		</form>
+	</div>
+
+	<!-- Body Section -->
+	<div class="body">
+		<div>
+			<!-- Navigation Menu -->
+			<div class="header">
+				<ul>
+					<li>
+						<a href="index.html">Home</a>
+					</li>
+					<li>
+						<a href="recipes.html">A to Z Recipes</a>
+					</li>
+					<li>
+						<a href="featured.html">Featured Recipes</a>
+					</li>
+					<li class="current">
+						<a href="videos.html">Videos</a>
+					</li>
+					<li>
+						<a href="about.html">About</a>
+					</li>
+					<li>
+						<a href="blog.html">Blog</a>
+					</li>
+				</ul>
+			</div>
+
+			<!-- Main Videos Content -->
+			<div class="body">
+				<div id="content">
+					<div>
+						<ul>
+							<li>
+								<h2><a href="featured.html">1. Crafting Authentic Nuoc Cham Dipping Sauce</a></h2>
+								<p>
+									Learn the golden ratio of fish sauce, lime juice, sugar, warm water, minced garlic, and bird's eye chili that brings every Vietnamese roll and pancake to life.
+								</p>
+								<video controls muted loop playsinline>
+									<source src="images/dipping-sauce.mp4" type="video/mp4">
+								</video>
+							</li>
+							<li>
+								<h2><a href="recipes.html">2. Preparing Fresh Vietnamese Herbs &amp; Greens</a></h2>
+								<p>
+									Discover how mint, perilla, cilantro, and crisp lettuce are washed, sorted, and plated to balance rich savory dishes with refreshing herbal aroma.
+								</p>
+								<video controls muted loop playsinline>
+									<source src="images/fresh-herbs-prep.mp4" type="video/mp4">
+								</video>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- Right Sidebar -->
+		<div>
+			<div>
+				<h3>Signature Dishes</h3>
+				<ul id="featured">
+					<li>
+						<a href="featured.html"><img src="images/hanoi-bun-cha.jpg" alt="Hanoi Bun Cha" width="80" height="80" style="object-fit: cover;"></a>
+						<div>
+							<h2><a href="featured.html">Hanoi Bun Cha</a></h2>
+							<span>Charcoal-grilled pork &amp; vermicelli</span>
+						</div>
+					</li>
+					<li>
+						<a href="recipes.html"><img src="images/fresh-spring-rolls.png" alt="Fresh Spring Rolls" width="80" height="80" style="object-fit: cover;"></a>
+						<div>
+							<h2><a href="recipes.html">Goi Cuon</a></h2>
+							<span>Fresh shrimp &amp; herb rolls</span>
+						</div>
+					</li>
+					<li>
+						<a href="recipes.html"><img src="images/vietnamese-banh-mi.jpg" alt="Vietnamese Banh Mi" width="80" height="80" style="object-fit: cover;"></a>
+						<div>
+							<h2><a href="recipes.html">Banh Mi Thit</a></h2>
+							<span>Crispy Vietnamese baguette</span>
+						</div>
+					</li>
+				</ul>
+			</div>
+
+			<div>
+				<h3>Culinary Stories</h3>
+				<ul id="blog">
+					<li>
+						<h2><a href="blog.html">The Magic of Vietnamese Street Food</a></h2>
+						<span class="date">Dec 1, 2026</span>
+						<p>
+							From bustling morning sidewalks in Hanoi to lively night markets in Saigon, plastic stools and steaming bowls bring strangers together.
+						</p>
+					</li>
+					<li>
+						<h2><a href="blog.html">Meaning of the Vietnamese Family Tray</a></h2>
+						<span class="date">Nov 24, 2026</span>
+						<p>
+							Steamed rice, savory braised meat, stir-fried greens, and clear soup placed in the center for everyone to share.
+						</p>
+					</li>
+				</ul>
+			</div>
+
+			<div style="background-color: #ffffff; padding: 12px; border-radius: 6px; border-left: 4px solid #2c5e4f; margin-top: 10px;">
+				<h3 style="margin-top: 0; color: #2c5e4f;">Project Creator</h3>
+				<p style="font-size: 12.5px; line-height: 1.55; color: #333333; margin: 6px 0 0 0;">
+					<strong>Pham Thu Huong</strong><br>
+					1st-Year Student (2026)<br>
+					Digital Business &amp; Innovation<br>
+					School of Economics, TIU<br>
+					<span style="color: #d84315; font-weight: bold;">Informatics &amp; Computing</span>
+				</p>
+			</div>
+		</div>
+	</div>
+
+	<!-- Footer Section -->
+	<div class="footer">
+		<div>
+			<p>
+				&copy; 2026 Taste of Vietnam | Student ID: <strong>26224555</strong> - <strong>Pham Thu Huong</strong> (Digital Business &amp; Innovation, TIU). All Rights Reserved. 
+			</p>
+		</div>
+	</div>
+</body>
+</html> 

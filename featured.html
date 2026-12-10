@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Featured Recipes - Taste of Vietnam</title>
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+	<style>
+		/* Custom Theme Colors */
+		body {
+			background: #e8f1f2 !important;
+		}
+		body > .header > div img {
+			max-height: 75px !important;
+			width: auto !important;
+			display: block !important;
+		}
+		.body > div:first-child > .header {
+			background-color: #2c5e4f !important;
+		}
+		.body > div:first-child > .header ul li a {
+			color: #ffffff !important;
+		}
+		.body > div:first-child > .header ul li.current a,
+		.body > div:first-child > .header ul li a:hover {
+			background-color: #d84315 !important;
+			color: #ffffff !important;
+		}
+		/* Filter Status Bar */
+		#filter-bar {
+			display: none;
+			background-color: #ffffff;
+			border-left: 5px solid #d84315;
+			padding: 12px 16px;
+			margin-bottom: 16px;
+			border-radius: 6px;
+			justify-content: space-between;
+			align-items: center;
+			box-shadow: 0 2px 5px rgba(0,0,0,0.06);
+		}
+		#filter-bar span {
+			color: #2c5e4f;
+			font-weight: bold;
+			font-size: 14px;
+		}
+		#filter-bar button {
+			background-color: #2c5e4f;
+			color: #ffffff;
+			border: none;
+			padding: 6px 14px;
+			border-radius: 4px;
+			cursor: pointer;
+			font-weight: bold;
+		}
+		#filter-bar button:hover {
+			background-color: #d84315;
+		}
+		/* Recipe Cards Styling */
+		.recipe-section {
+			background-color: #ffffff;
+			border-radius: 6px;
+			padding: 18px;
+			margin-bottom: 24px;
+			border-left: 5px solid #2c5e4f;
+			box-shadow: 0 2px 5px rgba(0,0,0,0.06);
+		}
+		.recipe-section h2 {
+			color: #2c5e4f !important;
+			font-size: 21px !important;
+			margin: 0 0 10px 0 !important;
+		}
+		.recipe-section h3 {
+			color: #d84315 !important;
+			border-bottom: 2px solid #e0e0e0;
+			padding-bottom: 5px;
+			margin-top: 15px !important;
+			font-size: 15px !important;
+		}
+		.featured-banner {
+			width: 100% !important;
+			height: 280px !important;
+			object-fit: cover !important;
+			border-radius: 6px !important;
+			margin: 10px 0 !important;
+			display: block !important;
+		}
+		.recipe-section ul, .recipe-section ol {
+			padding-left: 20px !important;
+			margin: 8px 0 !important;
+		}
+		.recipe-section li {
+			margin-bottom: 6px !important;
+			line-height: 1.5 !important;
+			color: #333333 !important;
+			height: auto !important;
+			float: none !important;
+			width: auto !important;
+		}
+		.back-top {
+			display: inline-block;
+			margin-top: 10px;
+			font-size: 12.5px;
+			color: #2c5e4f;
+			text-decoration: underline;
+			font-weight: bold;
+		}
+	</style>
+</head>
+<body id="top">
+	<!-- Header Section -->
+	<div class="header">
+		<div>
+			<a href="index.html"><img src="images/logo.png" alt="Taste of Vietnam Logo"></a>
+		</div>
+		<form action="recipes.html">
+			<input type="text" value="Search Vietnamese Recipes..." id="search" onfocus="this.value='';" onblur="if(this.value==''){this.value='Search Vietnamese Recipes...';}">
+			<input type="submit" value="" id="searchbtn">
+		</form>
+	</div>
+
+	<!-- Body Section -->
+	<div class="body">
+		<div>
+			<!-- Navigation Menu -->
+			<div class="header">
+				<ul>
+					<li>
+						<a href="index.html">Home</a>
+					</li>
+					<li>
+						<a href="recipes.html">A to Z Recipes</a>
+					</li>
+					<li class="current">
+						<a href="featured.html" onclick="showAllRecipes()">Featured Recipes</a>
+					</li>
+					<li>
+						<a href="videos.html">Videos</a>
+					</li>
+					<li>
+						<a href="about.html">About</a>
+					</li>
+					<li>
+						<a href="blog.html">Blog</a>
+					</li>
+				</ul>
+			</div>
+
+			<!-- Main Featured Recipes Content -->
+			<div class="body">
+				<div id="content">
+					<div>
+						<!-- Filter Status Bar (appears when viewing a single selected dish) -->
+						<div id="filter-bar">
+							<span>Showing selected recipe</span>
+							<button type="button" onclick="showAllRecipes()">Show All 8 Recipes</button>
+						</div>
+
+						<!-- 1. Hanoi Bun Cha -->
+						<div id="bun-cha" class="recipe-section">
+							<h2>Hanoi Bun Cha (Charcoal-Grilled Pork with Vermicelli)</h2>
+							<p>
+								Originating from Hanoi, Bun Cha is one of Vietnam's most iconic street food dishes. Smoky, caramelized pork patties and thinly sliced pork belly are grilled over hot charcoal and served in a warm, tangy-sweet fish sauce broth alongside fresh rice vermicelli, crisp herbs, and pickled green papaya.
+							</p>
+							<img src="images/hanoi-bun-cha.jpg" alt="Hanoi Bun Cha" class="featured-banner">
+							<h3>INGREDIENTS</h3>
+							<ul>
+								<li>500g pork belly (thinly sliced) &amp; 400g minced pork shoulder (for patties)</li>
+								<li>400g fresh Vietnamese rice vermicelli (bun)</li>
+								<li>3 tbsp fish sauce, 2 tbsp oyster sauce, 2 tbsp honey, minced lemongrass, garlic &amp; shallots</li>
+								<li>Dipping broth: 300ml warm water, 4 tbsp fish sauce, 3 tbsp sugar, 3 tbsp rice vinegar, chili &amp; pickled green papaya</li>
+							</ul>
+							<h3>DIRECTIONS</h3>
+							<ol>
+								<li><strong>Marinate &amp; grill:</strong> Season pork slices and patties with fish sauce, honey, garlic, and shallots for 1 hour. Grill over charcoal or air-fry at 200&deg;C for 12–15 minutes until caramelized.</li>
+								<li><strong>Make dipping broth &amp; serve:</strong> Dissolve sugar in warm water, add fish sauce and vinegar. Place grilled pork into warm broth and serve with cold vermicelli and fresh herbs.</li>
+							</ol>
+							<a href="recipes.html" class="back-top">&larr; Back to A to Z Recipes</a>
+						</div>
+
+						<!-- 2. Banh Mi Thit -->
+						<div id="banh-mi" class="recipe-section">
+							<h2>Banh Mi Thit (Vietnamese Baguette Sandwich)</h2>
+							<p>
+								A crispy, airy Vietnamese baguette stuffed with savory grilled or cold-cut pork, rich liver pate, tangy pickled carrots and daikon, fresh cilantro, cucumber, and chili soy sauce.
+							</p>
+							<img src="images/vietnamese-banh-mi.jpg" alt="Vietnamese Banh Mi" class="featured-banner">
+							<h3>INGREDIENTS</h3>
+							<ul>
+								<li>2 crispy Vietnamese baguettes (sliced lengthwise)</li>
+								<li>200g grilled lemongrass pork or Vietnamese ham (cha lua)</li>
+								<li>2 tbsp creamy pork liver pate &amp; 2 tbsp mayonnaise</li>
+								<li>Pickled daikon &amp; carrot strips, cucumber slices, fresh cilantro &amp; red chili</li>
+							</ul>
+							<h3>DIRECTIONS</h3>
+							<ol>
+								<li><strong>Toast &amp; spread:</strong> Warm the baguette until crisp, then spread mayonnaise and liver pate inside both halves.</li>
+								<li><strong>Assemble:</strong> Layer pork slices, cucumber, pickled carrots/daikon, cilantro, and chili, then drizzle with soy sauce.</li>
+							</ol>
+							<a href="recipes.html" class="back-top">&larr; Back to A to Z Recipes</a>
+						</div>
+
+						<!-- 3. Goi Cuon -->
+						<div id="goi-cuon" class="recipe-section">
+							<h2>Goi Cuon (Fresh Shrimp &amp; Pork Spring Rolls)</h2>
+							<p>
+								Light, refreshing translucent rice paper rolls packed with poached shrimp, sliced pork belly, rice vermicelli, and fragrant mint leaves, paired with rich hoisin-peanut sauce.
+							</p>
+							<img src="images/fresh-spring-rolls.png" alt="Fresh Spring Rolls" class="featured-banner">
+							<h3>INGREDIENTS</h3>
+							<ul>
+								<li>12 round rice paper wrappers &amp; 150g cooked rice vermicelli</li>
+								<li>200g poached shrimp (peeled and halved lengthwise) &amp; 200g boiled pork belly (thinly sliced)</li>
+								<li>Fresh lettuce, mint leaves, chives &amp; bean sprouts</li>
+								<li>Dipping sauce: 3 tbsp hoisin sauce, 1 tbsp creamy peanut butter, warm water &amp; crushed roasted peanuts</li>
+							</ul>
+							<h3>DIRECTIONS</h3>
+							<ol>
+								<li><strong>Soften &amp; layer:</strong> Dip rice paper in warm water for 3 seconds. Layer lettuce, herbs, vermicelli, and pork slices near the bottom edge.</li>
+								<li><strong>Roll tightly:</strong> Fold in the sides, place shrimp halves pink-side down, and roll firmly. Serve with warm peanut-hoisin sauce.</li>
+							</ol>
+							<a href="recipes.html" class="back-top">&larr; Back to A to Z Recipes</a>
+						</div>
+
+						<!-- 4. Banh Xeo -->
+						<div id="banh-xeo" class="recipe-section">
+							<h2>Banh Xeo (Crispy Savory Turmeric Crepe)</h2>
+							<p>
+								Sizzling golden rice flour crepes tinted with turmeric and enriched with coconut milk, folded over plump shrimp, pork slices, and crisp mung bean sprouts.
+							</p>
+							<img src="images/crispy-banh-xeo.jpeg" alt="Crispy Banh Xeo" class="featured-banner">
+							<h3>INGREDIENTS</h3>
+							<ul>
+								<li>200g rice flour, 50ml coconut milk, 350ml water, 1 tsp turmeric powder &amp; chopped scallions</li>
+								<li>200g shrimp, 150g thinly sliced pork &amp; 150g mung bean sprouts</li>
+								<li>Mustard greens, lettuce, fresh herbs &amp; sweet-sour fish sauce (nuoc cham)</li>
+							</ul>
+							<h3>DIRECTIONS</h3>
+							<ol>
+								<li><strong>Sizzle the batter:</strong> Stir-fry shrimp and pork in a hot oiled skillet, pour in a thin ladle of turmeric batter, add bean sprouts, and cover for 3 minutes until edges turn golden and crispy.</li>
+								<li><strong>Fold &amp; wrap:</strong> Fold the crepe in half, wrap pieces inside lettuce and herbs, and dip into nuoc cham.</li>
+							</ol>
+							<a href="recipes.html" class="back-top">&larr; Back to A to Z Recipes</a>
+						</div>
+
+						<!-- 5. Ca Phe Sua Da -->
+						<div id="ca-phe" class="recipe-section">
+							<h2>Ca Phe Sua Da (Vietnamese Iced Milk Coffee)</h2>
+							<p>
+								Bold, dark-roasted Vietnamese Robusta coffee slowly dripped through a metal Phin filter over rich sweetened condensed milk and poured over ice.
+							</p>
+							<img src="images/iced-milk-coffee.jpeg" alt="Ca Phe Sua Da" class="featured-banner">
+							<h3>INGREDIENTS</h3>
+							<ul>
+								<li>25g coarsely ground Vietnamese dark-roast Robusta coffee</li>
+								<li>2–3 tbsp sweetened condensed milk</li>
+								<li>100ml boiling water (95&deg;C) &amp; 1 tall glass of ice cubes</li>
+							</ul>
+							<h3>DIRECTIONS</h3>
+							<ol>
+								<li><strong>Brew with Phin:</strong> Spoon condensed milk into a glass, place the Phin filter on top, add coffee grounds, gently press the tamper, and pour boiling water slowly until all coffee drips through (4–5 minutes).</li>
+								<li><strong>Stir &amp; chill:</strong> Stir well until smooth caramel-brown and pour over ice.</li>
+							</ol>
+							<a href="recipes.html" class="back-top">&larr; Back to A to Z Recipes</a>
+						</div>
+
+						<!-- 6. Banh Chuoi Hap -->
+						<div id="banh-chuoi" class="recipe-section">
+							<h2>Banh Chuoi Hap (Steamed Banana Cake with Coconut Sauce)</h2>
+							<p>
+								A comforting Southern Vietnamese dessert of ripe sweet bananas steamed in chewy tapioca batter and topped with warm creamy coconut sauce and toasted sesame seeds.
+							</p>
+							<img src="images/steamed-banana-cake.webp" alt="Banh Chuoi Hap" class="featured-banner">
+							<h3>INGREDIENTS</h3>
+							<ul>
+								<li>5 ripe bananas (sliced), 150g tapioca starch, 50g sugar &amp; 1/4 tsp turmeric for golden color</li>
+								<li>Coconut sauce: 250ml coconut milk, 1 tbsp sugar, pinch of salt &amp; 1 tsp tapioca starch</li>
+								<li>Toasted white sesame seeds for garnish</li>
+							</ul>
+							<h3>DIRECTIONS</h3>
+							<ol>
+								<li><strong>Steam the cake:</strong> Mix sliced bananas with tapioca batter and steam for 25 minutes until translucent and bouncy.</li>
+								<li><strong>Simmer coconut sauce:</strong> Gently simmer coconut milk with sugar, salt, and starch until thick, pour over sliced banana cake, and sprinkle sesame seeds.</li>
+							</ol>
+							<a href="recipes.html" class="back-top">&larr; Back to A to Z Recipes</a>
+						</div>
+
+						<!-- 7. Che Ba Mau -->
+						<div id="che-ba-mau" class="recipe-section">
+							<h2>Che Ba Mau (Three-Color Sweet Dessert)</h2>
+							<p>
+								A vibrant layered Vietnamese dessert combining sweet red beans, creamy mung bean paste, fragrant pandan jelly, shaved ice, and rich coconut cream.
+							</p>
+							<img src="images/sweet-che-dessert.jpeg" alt="Che Ba Mau" class="featured-banner">
+							<h3>INGREDIENTS</h3>
+							<ul>
+								<li>100g cooked sweet red beans &amp; 100g steamed mashed yellow mung beans</li>
+								<li>100g pandan agar jelly (cut into small strips)</li>
+								<li>150ml sweetened coconut cream &amp; crushed ice</li>
+							</ul>
+							<h3>DIRECTIONS</h3>
+							<ol>
+								<li><strong>Layer the glass:</strong> Spoon red beans at the bottom, followed by mung bean paste and green pandan jelly.</li>
+								<li><strong>Top with coconut &amp; ice:</strong> Add crushed ice and drizzle creamy coconut milk on top before mixing.</li>
+							</ol>
+							<a href="recipes.html" class="back-top">&larr; Back to A to Z Recipes</a>
+						</div>
+
+						<!-- 8. Nuoc Mia -->
+						<div id="nuoc-mia" class="recipe-section">
+							<h2>Nuoc Mia (Fresh Pressed Sugarcane Juice with Kumquat)</h2>
+							<p>
+								Vietnam's ultimate refreshing street beverage—freshly pressed sugarcane juice brightened with a squeeze of aromatic kumquat juice over ice.
+							</p>
+							<img src="images/sugarcane-juice.webp" alt="Nuoc Mia" class="featured-banner">
+							<h3>INGREDIENTS</h3>
+							<ul>
+								<li>300ml freshly pressed sugarcane juice</li>
+								<li>2 fresh kumquats (halved and seeded)</li>
+								<li>1 glass of ice cubes</li>
+							</ul>
+							<h3>DIRECTIONS</h3>
+							<ol>
+								<li><strong>Infuse citrus:</strong> Squeeze kumquat juice directly into chilled sugarcane juice and stir lightly.</li>
+								<li><strong>Serve cold:</strong> Pour over plenty of ice for an instant tropical refresher.</li>
+							</ol>
+							<a href="recipes.html" class="back-top">&larr; Back to A to Z Recipes</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- Right Sidebar -->
+		<div>
+			<div>
+				<h3>Quick Recipe Jump</h3>
+				<ul id="blog">
+					<li><a href="#bun-cha" onclick="filterRecipe('bun-cha')">1. Hanoi Bun Cha</a></li>
+					<li><a href="#banh-mi" onclick="filterRecipe('banh-mi')">2. Banh Mi Thit</a></li>
+					<li><a href="#goi-cuon" onclick="filterRecipe('goi-cuon')">3. Goi Cuon (Spring Rolls)</a></li>
+					<li><a href="#banh-xeo" onclick="filterRecipe('banh-xeo')">4. Crispy Banh Xeo</a></li>
+					<li><a href="#ca-phe" onclick="filterRecipe('ca-phe')">5. Ca Phe Sua Da</a></li>
+					<li><a href="#banh-chuoi" onclick="filterRecipe('banh-chuoi')">6. Banh Chuoi Hap</a></li>
+					<li><a href="#che-ba-mau" onclick="filterRecipe('che-ba-mau')">7. Che Ba Mau</a></li>
+					<li><a href="#nuoc-mia" onclick="filterRecipe('nuoc-mia')">8. Nuoc Mia</a></li>
+				</ul>
+			</div>
+
+			<div>
+				<h3>Cooking Video</h3>
+				<a href="videos.html">
+					<video width="220" height="145" muted loop autoplay playsinline style="object-fit: cover; border-radius: 4px; display: block;">
+						<source src="images/cooking-process.mp4" type="video/mp4">
+					</video>
+				</a>
+				<span><a href="videos.html">Crispy Banh Xeo Preparation</a></span>
+			</div>
+
+			<div style="background-color: #ffffff; padding: 12px; border-radius: 6px; border-left: 4px solid #2c5e4f; margin-top: 10px;">
+				<h3 style="margin-top: 0; color: #2c5e4f;">Project Creator</h3>
+				<p style="font-size: 12.5px; line-height: 1.55; color: #333333; margin: 6px 0 0 0;">
+					<strong>Pham Thu Huong</strong><br>
+					1st-Year Student (2026)<br>
+					Digital Business &amp; Innovation<br>
+					School of Economics, TIU<br>
+					<span style="color: #d84315; font-weight: bold;">Informatics &amp; Computing</span>
+				</p>
+			</div>
+		</div>
+	</div>
+
+	<!-- Footer Section -->
+	<div class="footer">
+		<div>
+			<p>
+				&copy; 2026 Taste of Vietnam | Student ID: <strong>26224555</strong> - <strong>Pham Thu Huong</strong> (Digital Business &amp; Innovation, TIU). All Rights Reserved.
+			</p>
+			</p>
+		</div>
+	</div>
+
+	<!-- JavaScript: Show only the selected recipe when navigated via #hash -->
+	<script>
+		function filterRecipe(targetId) {
+			var sections = document.querySelectorAll('.recipe-section');
+			var found = false;
+			sections.forEach(function(sec) {
+				if (sec.id === targetId) {
+					sec.style.display = 'block';
+					found = true;
+				} else {
+					sec.style.display = 'none';
+				}
+			});
+			if (found) {
+				document.getElementById('filter-bar').style.display = 'flex';
+				window.scrollTo(0, 0);
+			}
+		}
+
+		function showAllRecipes() {
+			var sections = document.querySelectorAll('.recipe-section');
+			sections.forEach(function(sec) {
+				sec.style.display = 'block';
+			});
+			document.getElementById('filter-bar').style.display = 'none';
+			if (window.location.hash) {
+				history.replaceState(null, null, 'featured.html');
+			}
+		}
+
+		window.addEventListener('DOMContentLoaded', function() {
+			var hashId = window.location.hash.replace('#', '');
+			if (hashId) {
+				filterRecipe(hashId);
+			}
+		});
+	</script>
+</body>
+</html> 

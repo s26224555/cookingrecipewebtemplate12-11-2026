@@ -1,0 +1,590 @@
+/* === COMPLETE CLEAN STYLE.CSS - PHAM THU HUONG (ID: 26224555) === */
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+	background-color: #e8f1f2;
+	color: #2b2b2b;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13.5px;
+	line-height: 1.5;
+}
+
+a {
+	color: #2c5e4f;
+	text-decoration: none;
+}
+
+a:hover {
+	color: #d84315;
+	text-decoration: underline;
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+	border: 0;
+}
+
+/* === 1. TOP HEADER (LOGO + SEARCH BAR) === */
+body > .header,
+.top-brand-bar {
+	max-width: 1020px;
+	margin: 16px auto 12px;
+	padding: 0 16px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 20px;
+	flex-wrap: wrap;
+	background: transparent;
+}
+
+.brand-wordmark {
+	margin: 0;
+	font-family: Georgia, "Times New Roman", serif;
+	font-style: italic;
+	font-weight: bold;
+	font-size: 40px;
+	line-height: 1.05;
+	color: #8b2635;
+}
+
+body > .header form,
+.search-pill-box {
+	display: flex;
+	align-items: center;
+	background-color: #ffffff;
+	border: 1px solid #d5cfc7;
+	border-radius: 6px;
+	padding: 4px 10px;
+	min-width: 260px;
+	max-width: 340px;
+	width: 100%;
+	margin: 0;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+body > .header form input[type="text"],
+.search-pill-box input {
+	flex: 1 1 auto;
+	border: none;
+	outline: none;
+	background: transparent;
+	font-size: 12.5px;
+	color: #333333;
+	padding: 4px 6px;
+}
+
+body > .header form button,
+body > .header form input[type="submit"],
+.search-pill-box button {
+	border: none;
+	background: transparent;
+	color: #6b5e53;
+	font-size: 14px;
+	cursor: pointer;
+	padding: 2px 6px;
+}
+
+/* === 2. MAIN TWO-COLUMN LAYOUT (ONLY OUTER LEVEL: LEFT MAIN + RIGHT SIDEBAR) === */
+body > .body,
+.home-wrap,
+.main-layout-grid,
+.two-column-wrap {
+	max-width: 1020px;
+	margin: 0 auto 32px;
+	padding: 0 16px;
+	display: flex;
+	align-items: flex-start;
+	gap: 24px;
+}
+
+/* Left Main Column */
+body > .body > div:first-child,
+.home-left,
+.main-left-column,
+.main-col {
+	flex: 1 1 650px;
+	min-width: 0;
+}
+
+/* Right Sidebar Column */
+body > .body > div:last-child,
+.home-right,
+.side-right-column,
+.side-col {
+	flex: 0 0 260px;
+	min-width: 0;
+}
+
+/* Inner .body stays normal block so nested elements never break into extra columns */
+.body .body {
+	display: block;
+	width: 100%;
+	max-width: 100%;
+	margin: 0;
+	padding: 0;
+}
+
+/* === 3. HORIZONTAL NAVIGATION BAR === */
+.body > div:first-child > .header,
+.home-nav,
+.nav-bar-wrap {
+	display: block;
+	width: 100%;
+	background-color: #8f775c;
+	padding: 7px 10px;
+	margin-bottom: 14px;
+	border-radius: 2px;
+}
+
+.body > div:first-child > .header ul,
+.home-nav ul,
+.nav-bar-wrap ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px;
+}
+
+.body > div:first-child > .header ul li,
+.home-nav ul li,
+.nav-bar-wrap ul li {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.body > div:first-child > .header ul li a,
+.home-nav ul li a,
+.nav-bar-wrap ul li a {
+	display: inline-block;
+	padding: 7px 14px;
+	font-size: 11.5px;
+	font-weight: bold;
+	text-transform: uppercase;
+	text-decoration: none;
+	color: #f3ece2;
+	letter-spacing: 0.4px;
+	white-space: nowrap;
+}
+
+.body > div:first-child > .header ul li.selected a,
+.body > div:first-child > .header ul li a:hover,
+.home-nav ul li.selected a,
+.home-nav ul li a:hover,
+.nav-bar-wrap ul li.selected a,
+.nav-bar-wrap ul li a:hover {
+	background-color: #6e5942;
+	color: #ffffff;
+	text-decoration: none;
+}
+
+/* === 4. HERO IMAGE & CAPTION === */
+.hero-box,
+.hero-frame,
+.hero-showcase {
+	position: relative;
+	display: block;
+	width: 100%;
+	overflow: hidden;
+	background-color: #ffffff;
+	margin-bottom: 0;
+}
+
+.hero-box > a,
+.hero-frame > a {
+	display: block;
+	width: 100%;
+}
+
+.hero-box img,
+.hero-frame img,
+.hero-showcase img {
+	display: block;
+	width: 100%;
+	max-width: 100%;
+	height: 360px;
+	object-fit: cover;
+}
+
+.hero-caption-box {
+	position: relative;
+	width: 100%;
+	max-width: 100%;
+	background-color: #ffffff;
+	padding: 14px 16px;
+	border-left: 4px solid #2c5e4f;
+	border-bottom: 1px solid #dce6e7;
+}
+
+.hero-caption-box h2 {
+	margin: 0 0 6px;
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 18px;
+	font-weight: normal;
+	color: #2c5e4f;
+	line-height: 1.25;
+}
+
+.hero-caption-box p {
+	margin: 0;
+	font-size: 12px;
+	line-height: 1.45;
+	color: #444444;
+}
+
+/* === 5. BOTTOM 3-CARD STRIP (UNDER HERO) === */
+.strip-bar,
+.bottom-strip-cards,
+.body > div:first-child > .body > ul {
+	display: flex;
+	flex-wrap: wrap;
+	list-style: none;
+	background-color: #6f9883;
+	margin: 0 0 16px;
+	padding: 8px;
+	gap: 8px;
+}
+
+.strip-item,
+.bottom-strip-card,
+.body > div:first-child > .body > ul > li {
+	flex: 1 1 175px;
+	min-width: 0;
+	list-style: none;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 6px 8px;
+	text-decoration: none;
+	color: #ffffff;
+	background: transparent;
+	border: none;
+	margin: 0;
+}
+
+.strip-item.active-card,
+.body > div:first-child > .body > ul > li:first-child {
+	background-color: #ffffff;
+	color: #2b2b2b;
+}
+
+.strip-item img,
+.bottom-strip-card img,
+.body > div:first-child > .body > ul > li img {
+	width: 54px;
+	height: 54px;
+	object-fit: cover;
+	flex-shrink: 0;
+}
+
+.strip-title,
+.bottom-strip-card-title {
+	font-size: 11px;
+	font-weight: bold;
+	text-transform: uppercase;
+	line-height: 1.2;
+}
+
+.strip-item.active-card .strip-title,
+.body > div:first-child > .body > ul > li:first-child h3,
+.body > div:first-child > .body > ul > li:first-child a {
+	color: #8b3a2b;
+}
+
+.strip-sub,
+.bottom-strip-card-sub {
+	font-size: 10.5px;
+	line-height: 1.3;
+	margin-top: 2px;
+	opacity: 0.92;
+}
+
+/* === 6. SUBPAGES CONTENT CARDS (FEATURED, RECIPES, VIDEOS, BLOG, ABOUT) === */
+.main-left-column,
+.body > div:first-child > .body > div {
+	background-color: #ffffff;
+	border: 1px solid #d5e0e1;
+	border-radius: 6px;
+	padding: 16px 18px;
+	margin-bottom: 16px;
+}
+
+.recipe-horizontal-card,
+.card-item {
+	display: flex;
+	align-items: flex-start;
+	gap: 14px;
+	background: #ffffff;
+	border: 1px solid #dce6e7;
+	border-radius: 6px;
+	padding: 12px 14px;
+	margin-bottom: 12px;
+}
+
+.recipe-horizontal-card img,
+.card-item img {
+	width: 96px;
+	height: 78px;
+	object-fit: cover;
+	border-radius: 4px;
+	flex-shrink: 0;
+}
+
+.recipe-horizontal-title {
+	margin: 0 0 4px;
+	font-size: 13px;
+	font-weight: bold;
+	color: #2c5e4f;
+	text-transform: uppercase;
+	line-height: 1.3;
+}
+
+.recipe-horizontal-desc {
+	margin: 0;
+	font-size: 12.5px;
+	color: #333333;
+	line-height: 1.45;
+}
+
+/* === 7. RIGHT SIDEBAR (COOKING VIDEO, FEATURED / SIGNATURE DISHES, BLOG) === */
+body > .body > div:last-child h3,
+.home-right h3,
+.side-section-heading {
+	margin: 0 0 10px;
+	font-size: 12.5px;
+	font-weight: bold;
+	text-transform: uppercase;
+	color: #8b2635;
+	letter-spacing: 0.5px;
+}
+
+.side-video-card {
+	margin-bottom: 18px;
+}
+
+.side-video-thumb {
+	position: relative;
+	display: block;
+	width: 100%;
+	overflow: hidden;
+	border-radius: 4px;
+}
+
+.side-video-thumb img {
+	display: block;
+	width: 100%;
+	height: 140px;
+	object-fit: cover;
+}
+
+.side-video-caption {
+	margin-top: 8px;
+	text-align: center;
+	font-size: 11.5px;
+	font-weight: bold;
+	color: #5c4938;
+	text-transform: uppercase;
+}
+
+body > .body > div:last-child ul,
+.sig-list {
+	list-style: none;
+	margin: 0 0 18px;
+	padding: 0;
+}
+
+body > .body > div:last-child ul li,
+.sig-item,
+.side-recipe-item {
+	list-style: none;
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+	margin-bottom: 14px;
+	background: transparent;
+	border: none;
+	padding: 0;
+}
+
+body > .body > div:last-child ul li img,
+.sig-item img,
+.side-recipe-item img {
+	width: 60px;
+	height: 60px;
+	object-fit: cover;
+	border-radius: 4px;
+	flex-shrink: 0;
+}
+
+.sig-title,
+.side-recipe-title {
+	font-size: 11.5px;
+	font-weight: bold;
+	text-transform: uppercase;
+	color: #5a4634;
+	line-height: 1.25;
+}
+
+.sig-desc,
+.side-recipe-author {
+	font-size: 11px;
+	color: #555555;
+	line-height: 1.35;
+	margin-top: 3px;
+}
+
+/* === 8. ASSIGNMENT INFO, PROFESSOR REQUIREMENTS & JS CALCULATOR === */
+.template-banner {
+	background: linear-gradient(135deg, #2c5e4f, #1b3d33);
+	color: #ffffff;
+	padding: 12px 18px;
+	margin: 14px 0;
+	border-radius: 8px;
+	border-left: 6px solid #d84315;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+	font-size: 13px;
+	line-height: 1.5;
+	overflow-wrap: break-word;
+}
+
+.template-banner a {
+	color: #ffd54f;
+	font-weight: bold;
+	text-decoration: underline;
+}
+
+.index-assignment-box,
+.prof-req-panel {
+	display: block;
+	width: 100%;
+	clear: both;
+	background-color: #ffffff;
+	border: 1px solid #d5e0e1;
+	border-left: 5px solid #8b2635;
+	border-radius: 6px;
+	padding: 12px 16px;
+	margin: 14px 0;
+	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+	font-size: 12.5px;
+	line-height: 1.5;
+	color: #2f2f2f;
+	overflow-wrap: break-word;
+}
+
+.prof-req-panel h4 {
+	margin: 0 0 6px;
+	font-size: 13px;
+	font-weight: bold;
+	text-transform: uppercase;
+	color: #8b2635;
+}
+
+.prof-req-panel p {
+	margin: 4px 0;
+}
+
+.js-interactive-box {
+	display: block;
+	width: 100%;
+	background-color: #fffdf9;
+	border: 2px solid #2c5e4f;
+	border-radius: 10px;
+	padding: 16px 20px;
+	margin: 16px 0;
+	box-shadow: 0 4px 12px rgba(44, 94, 79, 0.12);
+}
+
+.js-interactive-box h3 {
+	margin-top: 0;
+	margin-bottom: 8px;
+	color: #d84315;
+	font-size: 16px;
+	line-height: 1.35;
+}
+
+.js-interactive-box input[type="number"],
+.js-interactive-box select {
+	padding: 6px 10px;
+	border: 1px solid #2c5e4f;
+	border-radius: 5px;
+	font-size: 13px;
+	margin-right: 8px;
+	color: #1b3d33;
+	background-color: #ffffff;
+}
+
+.js-interactive-box button {
+	background-color: #d84315;
+	color: #ffffff;
+	border: none;
+	padding: 7px 14px;
+	border-radius: 5px;
+	font-weight: bold;
+	cursor: pointer;
+	transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.js-interactive-box button:hover {
+	background-color: #bf360c;
+	transform: translateY(-1px);
+}
+
+.body img {
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.body img:hover {
+	transform: scale(1.02);
+	box-shadow: 0 6px 14px rgba(0, 0, 0, 0.16);
+}
+
+/* === 9. FOOTER & MOBILE RESPONSIVE === */
+.footer {
+	max-width: 1020px;
+	margin: 24px auto 0;
+	background-color: #2c5e4f;
+	color: #ffffff;
+	padding: 16px 20px;
+	font-size: 13px;
+	border-radius: 4px;
+	clear: both;
+}
+
+.footer a {
+	color: #ffd54f;
+}
+
+@media (max-width: 820px) {
+	body > .header,
+	.top-brand-bar,
+	body > .body,
+	.home-wrap,
+	.main-layout-grid,
+	.two-column-wrap {
+		flex-direction: column;
+		align-items: stretch;
+	}
+
+	body > .header form,
+	.search-pill-box,
+	body > .body > div:last-child,
+	.home-right,
+	.side-right-column,
+	.side-col {
+		max-width: 100%;
+		flex: 1 1 auto;
+		width: 100%;
+	}
+} 

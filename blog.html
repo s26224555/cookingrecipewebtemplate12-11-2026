@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Food Culture Blog - Taste of Vietnam</title>
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+	<style>
+		/* Custom Theme Colors */
+		body {
+			background: #e8f1f2 !important;
+		}
+		body > .header > div img {
+			max-height: 75px !important;
+			width: auto !important;
+			display: block !important;
+		}
+		.body > div:first-child > .header {
+			background-color: #2c5e4f !important;
+		}
+		.body > div:first-child > .header ul li a {
+			color: #ffffff !important;
+		}
+		.body > div:first-child > .header ul li.current a,
+		.body > div:first-child > .header ul li a:hover {
+			background-color: #d84315 !important;
+			color: #ffffff !important;
+		}
+		/* Blog Posts Full-Height & Image Fit Styling */
+		#content ul {
+			padding: 0 !important;
+		}
+		#content ul li {
+			background-color: #ffffff !important;
+			border-radius: 6px !important;
+			padding: 16px !important;
+			margin-bottom: 18px !important;
+			border-left: 4px solid #2c5e4f !important;
+			height: auto !important;
+			overflow: visible !important;
+		}
+		#content ul li h2 {
+			margin: 0 0 6px 0 !important;
+		}
+		#content ul li h2 a {
+			color: #2c5e4f !important;
+			text-decoration: none !important;
+		}
+		#content ul li .date {
+			display: block !important;
+			color: #d84315 !important;
+			font-size: 12.5px !important;
+			margin-bottom: 10px !important;
+		}
+		#content ul li img {
+			width: 100% !important;
+			height: 250px !important;
+			object-fit: cover !important;
+			border-radius: 6px !important;
+			margin: 10px 0 !important;
+			display: block !important;
+		}
+		#content ul li p {
+			display: block !important;
+			position: static !important;
+			width: 100% !important;
+			height: auto !important;
+			margin: 8px 0 0 0 !important;
+			padding: 0 !important;
+			font-size: 13.5px !important;
+			line-height: 1.55 !important;
+			color: #333333 !important;
+		}
+	</style>
+</head>
+<body>
+	<!-- Header Section -->
+	<div class="header">
+		<div>
+			<a href="index.html"><img src="images/logo.png" alt="Taste of Vietnam Logo"></a>
+		</div>
+		<form action="recipes.html">
+			<input type="text" value="Search Vietnamese Recipes..." id="search" onfocus="this.value='';" onblur="if(this.value==''){this.value='Search Vietnamese Recipes...';}">
+			<input type="submit" value="" id="searchbtn">
+		</form>
+	</div>
+
+	<!-- Body Section -->
+	<div class="body">
+		<div>
+			<!-- Navigation Menu -->
+			<div class="header">
+				<ul>
+					<li>
+						<a href="index.html">Home</a>
+					</li>
+					<li>
+						<a href="recipes.html">A to Z Recipes</a>
+					</li>
+					<li>
+						<a href="featured.html">Featured Recipes</a>
+					</li>
+					<li>
+						<a href="videos.html">Videos</a>
+					</li>
+					<li>
+						<a href="about.html">About</a>
+					</li>
+					<li class="current">
+						<a href="blog.html">Blog</a>
+					</li>
+				</ul>
+			</div>
+
+			<!-- Main Blog Content -->
+			<div class="body">
+				<div id="content">
+					<div>
+						<ul>
+							<li>
+								<h2><a href="blog.html">The Magic of Vietnamese Street Food Culture</a></h2>
+								<span class="date">Dec 1, 2026 &bull; By Pham Thu Huong</span>
+								<img src="images/street-food-culture.webp" alt="Vietnamese Street Food Night Market">
+								<p>
+									From bustling morning sidewalks in Hanoi's Old Quarter to vibrant lantern-lit night markets in Saigon, Vietnamese street food is more than a quick meal—it is the living heartbeat of community life. Sitting on low plastic stools beside steaming pots of broth and sizzling grills brings neighbors, students, and travelers together around shared flavors.
+								</p>
+							</li>
+							<li>
+								<h2><a href="blog.html">Meaning of the Traditional Vietnamese Family Tray (Mam Com)</a></h2>
+								<span class="date">Nov 24, 2026 &bull; By Pham Thu Huong</span>
+								<img src="images/vietnamese-feast.jpg" alt="Traditional Vietnamese Family Tray">
+								<p>
+									Unlike Western dining where each guest receives an individual plated course, a traditional Vietnamese family meal places all dishes—steamed jasmine rice, braised pork or fish, stir-fried seasonal greens, and a clear sour soup—in the center of a round tray. Everyone shares from the same bowls, reflecting harmony, respect, and togetherness.
+								</p>
+							</li>
+							<li>
+								<h2><a href="blog.html">Regional Culinary Identity: North, Central &amp; South</a></h2>
+								<span class="date">Nov 15, 2026 &bull; By Pham Thu Huong</span>
+								<img src="images/grilled-pork.jpg" alt="Vietnamese Grilled Pork Dish">
+								<p>
+									Vietnam's diverse geography creates three distinct culinary personalities. Northern cuisine prizes subtle balance and delicate clear broths; Central Hue cuisine showcases bold chili heat and intricate royal presentation; while Southern cooking embraces tropical sweetness, coconut milk, and abundant fresh herbs.
+								</p>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- Right Sidebar -->
+		<div>
+			<div>
+				<h3>Cooking Video</h3>
+				<a href="videos.html">
+					<video width="220" height="145" muted loop autoplay playsinline style="object-fit: cover; border-radius: 4px; display: block;">
+						<source src="images/cooking-process.mp4" type="video/mp4">
+					</video>
+				</a>
+				<span><a href="videos.html">Crispy Banh Xeo Preparation</a></span>
+			</div>
+
+			<div>
+				<h3>Signature Dishes</h3>
+				<ul id="featured">
+					<li>
+						<a href="featured.html"><img src="images/hanoi-bun-cha.jpg" alt="Hanoi Bun Cha" width="80" height="80" style="object-fit: cover;"></a>
+						<div>
+							<h2><a href="featured.html">Hanoi Bun Cha</a></h2>
+							<span>Charcoal-grilled pork &amp; vermicelli</span>
+						</div>
+					</li>
+					<li>
+						<a href="recipes.html"><img src="images/iced-milk-coffee.jpeg" alt="Ca Phe Sua Da" width="80" height="80" style="object-fit: cover;"></a>
+						<div>
+							<h2><a href="recipes.html">Ca Phe Sua Da</a></h2>
+							<span>Iced milk coffee with Phin filter</span>
+						</div>
+					</li>
+					<li>
+						<a href="recipes.html"><img src="images/steamed-banana-cake.webp" alt="Banh Chuoi Hap" width="80" height="80" style="object-fit: cover;"></a>
+						<div>
+							<h2><a href="recipes.html">Banh Chuoi Hap</a></h2>
+							<span>Steamed banana cake with coconut</span>
+						</div>
+					</li>
+				</ul>
+			</div>
+
+			<div style="background-color: #ffffff; padding: 12px; border-radius: 6px; border-left: 4px solid #2c5e4f; margin-top: 10px;">
+				<h3 style="margin-top: 0; color: #2c5e4f;">Project Creator</h3>
+				<p style="font-size: 12.5px; line-height: 1.55; color: #333333; margin: 6px 0 0 0;">
+					<strong>Pham Thu Huong</strong><br>
+					1st-Year Student (2026)<br>
+					Digital Business &amp; Innovation<br>
+					School of Economics, TIU<br>
+					<span style="color: #d84315; font-weight: bold;">Informatics &amp; Computing</span>
+				</p>
+			</div>
+		</div>
+	</div>
+
+	<!-- Footer Section -->
+	<div class="footer"> 
+		<div>
+			<p>
+				&copy; 2026 Taste of Vietnam | Student ID: <strong>26224555</strong> - <strong>Pham Thu Huong</strong> (Digital Business &amp; Innovation, TIU). All Rights Reserved.
+			</p>
+		</div>
+	</div>
+</body>
+</html> 
