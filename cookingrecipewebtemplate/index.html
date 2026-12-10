@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Taste of Vietnam - Vietnamese Food &amp; Culinary Culture</title>
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+	<style>
+		/* Custom Theme Colors */
+		body {
+			background: #e8f1f2 !important;
+		}
+		/* Fix Logo Size in Header */
+		body > .header > div img {
+			max-height: 75px !important;
+			width: auto !important;
+			display: block !important;
+		}
+		/* Navigation Bar Theme */
+		.body > div:first-child > .header {
+			background-color: #2c5e4f !important;
+		}
+		.body > div:first-child > .header ul li a {
+			color: #ffffff !important;
+		}
+		.body > div:first-child > .header ul li.current a,
+		.body > div:first-child > .header ul li a:hover {
+			background-color: #d84315 !important;
+			color: #ffffff !important;
+		}
+		/* Hero Banner Full-Width Fix */
+		.hero-box {
+			position: relative !important;
+			width: 680px !important;
+			height: 360px !important;
+			overflow: hidden !important;
+		}
+		.hero-box > a {
+			display: block !important;
+			width: 680px !important;
+			height: 360px !important;
+		}
+		.hero-box > a > img {
+			width: 680px !important;
+			height: 360px !important;
+			max-width: none !important;
+			object-fit: cover !important;
+			display: block !important;
+		}
+		/* Hero Caption Card */
+		.hero-caption {
+			position: absolute !important;
+			bottom: 14px !important;
+			left: 14px !important;
+			top: auto !important;
+			width: 310px !important;
+			height: auto !important;
+			background: rgba(255, 255, 255, 0.94) !important;
+			padding: 12px 14px !important;
+			border-left: 5px solid #d84315 !important;
+			border-radius: 4px !important;
+			box-shadow: 0 2px 8px rgba(0,0,0,0.22) !important;
+		}
+		.hero-caption h1 {
+			margin: 0 0 5px 0 !important;
+			font-size: 19px !important;
+			line-height: 1.2 !important;
+		}
+		.hero-caption h1 a {
+			color: #2c5e4f !important;
+			text-decoration: none !important;
+		}
+		.hero-caption p {
+			margin: 0 !important;
+			font-size: 12px !important;
+			line-height: 1.4 !important;
+			color: #333333 !important;
+		}
+		/* Bottom 4 Category Cards Full-Fit Fix */
+		.body > div:first-child > .footer ul li {
+			background-color: #ffffff !important;
+			border-radius: 6px !important;
+			overflow: hidden !important;
+			padding: 0 !important;
+		}
+		.body > div:first-child > .footer ul li h2 a {
+			color: #2c5e4f !important;
+		}
+		.body > div:first-child > .footer ul li > a {
+			display: block !important;
+			width: 100% !important;
+		}
+		.body > div:first-child > .footer ul li > a > img,
+		.body > div:first-child > .footer ul li > a > video {
+			width: 312px !important;
+			height: 255px !important;
+			max-width: none !important;
+			object-fit: cover !important;
+			display: block !important;
+		}
+		/* Index Assignment Info & Custom JS Widget */
+		.index-assignment-box {
+			background-color: #ffffff;
+			border: 2px solid #2c5e4f;
+			border-left: 6px solid #d84315;
+			border-radius: 8px;
+			padding: 14px 18px;
+			margin: 0 0 16px 0;
+			box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+		}
+		.index-assignment-box h2 {
+			margin: 0 0 6px 0;
+			color: #d84315;
+			font-size: 18px;
+		}
+		.index-assignment-box p {
+			margin: 5px 0;
+			font-size: 13px;
+			line-height: 1.5;
+			color: #333333;
+		}
+		.index-assignment-box a {
+			color: #2c5e4f;
+			font-weight: bold;
+			text-decoration: underline;
+		}
+		.pho-calc-row {
+			margin-top: 10px;
+			padding-top: 10px;
+			border-top: 1px dashed #c8d6d2;
+		}
+		.pho-calc-row input[type="number"] {
+			width: 72px;
+			padding: 5px 8px;
+			border: 1px solid #2c5e4f;
+			border-radius: 4px;
+			font-size: 13px;
+			margin: 0 6px;
+		}
+		.pho-calc-row button {
+			background-color: #d84315;
+			color: #ffffff;
+			border: none;
+			padding: 6px 12px;
+			border-radius: 4px;
+			font-weight: bold;
+			cursor: pointer;
+		}
+		.pho-calc-row button:hover {
+			background-color: #bf360c;
+		}
+		#phoResult {
+			margin-top: 10px;
+			padding: 10px 12px;
+			background-color: #eef6f3;
+			border-radius: 6px;
+			font-size: 13px;
+			color: #1b3d33;
+		}
+	</style>
+</head>
+<body>
+	<!-- Header Section -->
+	<div class="header">
+		<div>
+			<a href="index.html"><img src="images/logo.png" alt="Taste of Vietnam Logo"></a>
+		</div>
+		<form action="recipes.html">
+			<input type="text" value="Search Vietnamese Recipes..." id="search" onfocus="this.value='';" onblur="if(this.value==''){this.value='Search Vietnamese Recipes...';}">
+			<input type="submit" value="" id="searchbtn">
+		</form>
+	</div>
+
+	<!-- Body Section -->
+	<div class="body">
+		<div>
+			<!-- Navigation Menu -->
+			<div class="header">
+				<ul>
+					<li class="current">
+						<a href="index.html">Home</a>
+					</li>
+					<li>
+						<a href="recipes.html">A to Z Recipes</a>
+					</li>
+					<li>
+						<a href="featured.html">Featured Recipes</a>
+					</li>
+					<li>
+						<a href="videos.html">Videos</a>
+					</li>
+					<li>
+						<a href="about.html">About</a>
+					</li>
+					<li>
+						<a href="blog.html">Blog</a>
+					</li>
+				</ul>
+			</div>
+
+			<!-- Main Content Area -->
+			<div class="body">
+				<div id="js-welcome-banner" style="background: linear-gradient(90deg, #2c5e4f, #3d7a67); color: #ffffff; padding: 10px 16px; border-radius: 6px; border-left: 5px solid #ffd54f; margin-bottom: 14px; font-size: 13.5px; font-weight: bold; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);"></div>
+				<!-- Single Clean Assignment & Interactive JS Panel (Index Only) -->
+				<div class="index-assignment-box">
+					<h2 id="js-welcome-heading">Welcome to Taste of Vietnam!</h2>
+					<p>
+						<strong>Original Template:</strong>
+						<a href="https://freewebsitetemplates.com/preview/cookingrecipewebtemplate/index.html" target="_blank">
+							https://freewebsitetemplates.com/preview/cookingrecipewebtemplate/index.html
+						</a>
+					</p>
+					<p>
+						<strong>Custom CSS &amp; Layout:</strong> Customized background (#e8f1f2), forest green (#2c5e4f) and terracotta (#d84315) accents, hero caption overlay, and image hover zoom in <code>css/style.css</code>.
+					</p>
+					<div class="pho-calc-row">
+						<label for="servingsInput"><strong>Vietnamese Pho Portion Calculator (JS Input):</strong> Bowls</label>
+						<input type="number" id="servingsInput" min="1" max="50" value="2">
+						<button type="button" onclick="calculatePhoIngredients()">Calculate Ingredients</button>
+						<div id="phoResult">
+							Enter a bowl count above and click <strong>Calculate Ingredients</strong> to see ingredient amounts.
+						</div>
+					</div>
+				</div>
+
+				<div class="hero-box">
+					<a href="featured.html"><img src="images/vietnamese-feast.jpg" alt="Traditional Vietnamese Family Feast"></a>
+					<div class="hero-caption">
+						<h1><a href="featured.html">The Harmony of Five Flavors</a></h1>
+						<p>
+							Vietnamese cuisine is celebrated worldwide for its delicate balance of five tastes: spicy, sour, bitter, salty, and sweet—combining fresh herbs and fragrant broth in every meal.
+						</p>
+					</div>
+				</div>
+
+				<!-- Horizontal Highlight Bar -->
+				<ul>
+					<li class="current">
+						<a href="featured.html"><img src="images/vietnamese-feast.jpg" alt="Vietnamese Feast" width="60" height="60" style="object-fit: cover;"></a>
+						<div>
+							<h2><a href="featured.html">Family Feast</a></h2>
+							<p>Shared dishes around a warm tray</p>
+						</div>
+					</li>
+					<li>
+						<a href="recipes.html"><img src="images/vietnamese-banh-mi.jpg" alt="Vietnamese Banh Mi" width="60" height="60" style="object-fit: cover;"></a>
+						<div>
+							<h2><a href="recipes.html">Crispy Banh Mi</a></h2>
+							<p>Iconic baguette with savory fillings</p>
+						</div>
+					</li>
+					<li>
+						<a href="recipes.html"><img src="images/sweet-che-dessert.jpeg" alt="Sweet Che Dessert" width="60" height="60" style="object-fit: cover;"></a>
+						<div>
+							<h2><a href="recipes.html">Sweet Che</a></h2>
+							<p>Beans, jelly &amp; coconut milk</p>
+						</div>
+					</li>
+				</ul>
+			</div>
+
+			<!-- Bottom Section: 4 Category Cards -->
+			<div class="footer">
+				<ul>
+					<li>
+						<h2><a href="featured.html">Featured Recipes</a></h2>
+						<a href="featured.html"><img src="images/fresh-spring-rolls.png" alt="Fresh Spring Rolls"></a>
+					</li>
+					<li>
+						<h2><a href="recipes.html">A to Z Recipes</a></h2>
+						<a href="recipes.html"><img src="images/hanoi-bun-cha.jpg" alt="Hanoi Bun Cha"></a>
+					</li>
+				</ul>
+				<ul>
+					<li>
+						<h2><a href="videos.html">Cooking Videos</a></h2>
+						<a href="videos.html">
+							<video muted loop autoplay playsinline>
+								<source src="images/cooking-process.mp4" type="video/mp4">
+							</video>
+						</a>
+					</li>
+					<li>
+						<h2><a href="blog.html">Food Culture Blog</a></h2>
+						<a href="blog.html"><img src="images/street-food-culture.webp" alt="Vietnamese Street Food Culture"></a>
+					</li>
+				</ul>
+			</div>
+		</div>
+
+		<!-- Right Sidebar -->
+		<div>
+			<div>
+				<h3>Signature Dishes</h3>
+				<ul id="featured">
+					<li>
+						<a href="featured.html"><img src="images/grilled-pork.jpg" alt="Grilled Pork Vermicelli" width="80" height="80" style="object-fit: cover;"></a>
+						<div>
+							<h2><a href="featured.html">Grilled Pork</a></h2>
+							<span>Charcoal-marinated lemongrass pork</span>
+						</div>
+					</li>
+					<li>
+						<a href="recipes.html"><img src="images/iced-milk-coffee.jpeg" alt="Vietnamese Iced Milk Coffee" width="80" height="80" style="object-fit: cover;"></a>
+						<div>
+							<h2><a href="recipes.html">Ca Phe Sua Da</a></h2>
+							<span>Bold Phin drip coffee with sweet milk</span>
+						</div>
+					</li>
+					<li>
+						<a href="recipes.html"><img src="images/steamed-banana-cake.webp" alt="Steamed Banana Cake" width="80" height="80" style="object-fit: cover;"></a>
+						<div>
+							<h2><a href="recipes.html">Banh Chuoi Hap</a></h2>
+							<span>Steamed banana cake with coconut sauce</span>
+						</div>
+					</li>
+				</ul>
+			</div>
+
+			<div>
+				<h3>Culinary Stories</h3>
+				<ul id="blog">
+					<li>
+						<h2><a href="blog.html">The Magic of Vietnamese Street Food</a></h2>
+						<span class="date">Dec 1, 2026</span>
+						<p>
+							From bustling morning sidewalks in Hanoi to lively night markets in Saigon, plastic stools and steaming bowls bring strangers together like old friends.
+						</p>
+					</li>
+					<li>
+						<h2><a href="blog.html">Meaning of the Vietnamese Family Tray</a></h2>
+						<span class="date">Nov 24, 2026</span>
+						<p>
+							Unlike individual plated courses, a Vietnamese family meal places steamed rice, savory braised meat, stir-fried greens, and clear soup in the center for everyone to share.
+						</p>
+					</li>
+					<li>
+						<h2><a href="blog.html">North, Central &amp; South Flavors</a></h2>
+						<span class="date">Nov 15, 2026</span>
+						<p>
+							Explore how geography shapes taste: subtle elegance in the North, bold royal spiciness in Central Hue, and vibrant sweetness in the Mekong Delta.
+						</p>
+					</li>
+				</ul>
+			</div>
+
+			<div style="background-color: #ffffff; padding: 12px; border-radius: 6px; border-left: 4px solid #2c5e4f; margin-top: 10px;">
+				<h3 style="margin-top: 0; color: #2c5e4f;">Project Creator</h3>
+				<p style="font-size: 12.5px; line-height: 1.55; color: #333333; margin: 6px 0 0 0;">
+					<strong>Pham Thu Huong</strong><br>
+					1st-Year Student (2026)<br>
+					Digital Business &amp; Innovation<br>
+					School of Economics, TIU<br>
+					<span style="color: #d84315; font-weight: bold;">Informatics &amp; Computing</span>
+				</p>
+			</div>
+		</div>
+	</div>
+
+	<!-- Footer Section -->
+	<div class="footer">
+		<div>
+			<p>
+				&copy; 2026 Taste of Vietnam | Student ID: <strong>26224555</strong> - <strong>Pham Thu Huong</strong> (Digital Business &amp; Innovation, TIU). All Rights Reserved.
+			</p>
+		</div>
+	</div>
+
+	<!-- Welcome Modal Box (Step 1: nằm ngay sau Footer và phía trên <script>) -->
+	<div id="welcomeModal" style="position: fixed; inset: 0; background: rgba(0, 0, 0, 0.55); display: flex; align-items: center; justify-content: center; z-index: 9999;">
+		<div style="background: #ffffff; border-top: 6px solid #d84315; border-radius: 10px; max-width: 420px; width: 90%; padding: 22px 24px; text-align: center; box-shadow: 0 10px 28px rgba(0,0,0,0.3); font-family: Arial, sans-serif;">
+			<h2 style="margin: 0 0 10px 0; color: #2c5e4f; font-size: 20px;">Welcome to Taste of Vietnam!</h2>
+			<p id="welcomeModalText" style="margin: 0 0 16px 0; color: #333333; font-size: 14px; line-height: 1.5;"></p>
+			<button type="button" onclick="closeWelcomeModal()" style="background: #d84315; color: #ffffff; border: none; padding: 9px 20px; border-radius: 5px; font-weight: bold; font-size: 13.5px; cursor: pointer;">
+				Start Exploring
+			</button>
+		</div>
+	</div>
+
+	<!-- JavaScript Section (Step 2: nằm ngay trước thẻ đóng </body>) -->
+	<script>
+		function closeWelcomeModal() {
+			var modal = document.getElementById("welcomeModal");
+			if (modal) {
+				modal.style.display = "none";
+			}
+		}
+
+		function calculatePhoIngredients() {
+			var inputEl = document.getElementById("servingsInput");
+			var resultEl = document.getElementById("phoResult");
+			if (!inputEl || !resultEl) {
+				return;
+			}
+
+			var bowls = parseInt(inputEl.value, 10);
+			if (isNaN(bowls) || bowls < 1) {
+				resultEl.innerHTML = "<span style='color: #d84315; font-weight: bold;'>Please enter a valid number of bowls (1 or more).</span>";
+				return;
+			}
+
+			var beefGrams = bowls * 150;
+			var noodlesGrams = bowls * 120;
+			var brothMl = bowls * 400;
+			var onionCount = Math.max(1, Math.round(bowls * 0.5 * 10) / 10);
+
+			resultEl.innerHTML =
+				"<strong>Ingredients for " + bowls + " bowl(s) of Pho:</strong>" +
+				"<ul style='margin: 6px 0 0 18px; padding: 0; list-style-type: disc;'>" +
+				"<li>Beef (brisket &amp; rare steak): <strong>" + beefGrams + " g</strong></li>" +
+				"<li>Rice noodles (banh pho): <strong>" + noodlesGrams + " g</strong></li>" +
+				"<li>Simmered broth: <strong>" + brothMl + " ml</strong></li>" +
+				"<li>Charred onion &amp; aromatics: <strong>~" + onionCount + "</strong></li>" +
+				"</ul>";
+		}
+
+		document.addEventListener("DOMContentLoaded", function () {
+			var modalText = document.getElementById("welcomeModalText");
+			if (modalText) {
+				modalText.textContent = "Xin chào! Welcome to Pham Thu Huong's (ID: 26224555) Vietnamese Culinary Website. Discover authentic dishes, recipes, and food culture!";
+			}
+
+			var inputEl = document.getElementById("servingsInput");
+			if (inputEl) {
+				inputEl.addEventListener("keydown", function (event) {
+					if (event.key === "Enter") {
+						event.preventDefault();
+						calculatePhoIngredients();
+					}
+				});
+			}
+		});
+	</script>
+</body>
+</html> 
