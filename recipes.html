@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>A to Z Recipes - Taste of Vietnam</title>
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+	<style>
+		/* Custom Theme Colors */
+		body {
+			background: #e8f1f2 !important;
+		}
+		body > .header > div img {
+			max-height: 75px !important;
+			width: auto !important;
+			display: block !important;
+		}
+		.body > div:first-child > .header {
+			background-color: #2c5e4f !important;
+		}
+		.body > div:first-child > .header ul li a {
+			color: #ffffff !important;
+		}
+		.body > div:first-child > .header ul li.current a,
+		.body > div:first-child > .header ul li a:hover {
+			background-color: #d84315 !important;
+			color: #ffffff !important;
+		}
+		/* Recipe List Styling */
+		#content ul li {
+			background-color: #ffffff !important;
+			border-radius: 6px !important;
+			padding: 12px !important;
+			margin-bottom: 14px !important;
+			border-left: 4px solid #2c5e4f !important;
+		}
+		#content ul li h2 a {
+			color: #2c5e4f !important;
+		}
+		#content ul li h2 a:hover {
+			color: #d84315 !important;
+		}
+		#content ul li img {
+			width: 140px !important;
+			height: 110px !important;
+			object-fit: cover !important;
+			border-radius: 4px !important;
+		}
+	</style>
+</head>
+<body>
+	<!-- Header Section -->
+	<div class="header">
+		<div>
+			<a href="index.html"><img src="images/logo.png" alt="Taste of Vietnam Logo"></a>
+		</div>
+		<form action="recipes.html">
+			<input type="text" value="Search Vietnamese Recipes..." id="search" onfocus="this.value='';" onblur="if(this.value==''){this.value='Search Vietnamese Recipes...';}">
+			<input type="submit" value="" id="searchbtn">
+		</form>
+	</div>
+
+	<!-- Body Section -->
+	<div class="body">
+		<div>
+			<!-- Navigation Menu -->
+			<div class="header">
+				<ul>
+					<li>
+						<a href="index.html">Home</a>
+					</li>
+					<li class="current">
+						<a href="recipes.html">A to Z Recipes</a>
+					</li>
+					<li>
+						<a href="featured.html">Featured Recipes</a>
+					</li>
+					<li>
+						<a href="videos.html">Videos</a>
+					</li>
+					<li>
+						<a href="about.html">About</a>
+					</li>
+					<li>
+						<a href="blog.html">Blog</a>
+					</li>
+				</ul>
+			</div>
+
+			<!-- Main A-Z Recipes List -->
+			<div class="body">
+				<div id="content">
+					<div>
+						<ul>
+							<li>
+								<a href="featured.html"><img src="images/steamed-banana-cake.webp" alt="Banh Chuoi Hap"></a>
+								<div>
+									<h2><a href="featured.html">Banh Chuoi Hap (Steamed Banana Cake)</a></h2>
+									<p>
+										A beloved Southern Vietnamese dessert made from ripe sweet bananas steamed in tapioca batter until chewy and translucent, topped with creamy coconut milk sauce and toasted sesame seeds.
+									</p>
+								</div>
+							</li>
+							<li>
+								<a href="featured.html"><img src="images/vietnamese-banh-mi.jpg" alt="Vietnamese Banh Mi"></a>
+								<div>
+									<h2><a href="featured.html">Banh Mi Thit (Vietnamese Baguette Sandwich)</a></h2>
+									<p>
+										Crisp, airy Vietnamese baguette filled with savory pork, rich liver pate, pickled daikon and carrots, fresh cilantro, cucumber slices, and a dash of chili soy sauce.
+									</p>
+								</div>
+							</li>
+							<li>
+								<a href="featured.html"><img src="images/crispy-banh-xeo.jpeg" alt="Crispy Banh Xeo"></a>
+								<div>
+									<h2><a href="featured.html">Banh Xeo (Crispy Savory Crepe)</a></h2>
+									<p>
+										Sizzling golden turmeric rice crepe stuffed with shrimp, pork slices, and mung bean sprouts, wrapped in fresh mustard greens and dipped in sweet-and-sour fish sauce.
+									</p>
+								</div>
+							</li>
+							<li>
+								<a href="featured.html"><img src="images/hanoi-bun-cha.jpg" alt="Hanoi Bun Cha"></a>
+								<div>
+									<h2><a href="featured.html">Bun Cha Ha Noi (Grilled Pork Vermicelli)</a></h2>
+									<p>
+										Charcoal-grilled pork patties and caramelized pork belly served in warm sweet-tangy dipping broth with rice noodles, pickled green papaya, and aromatic herbs.
+									</p>
+								</div>
+							</li>
+							<li>
+								<a href="featured.html"><img src="images/iced-milk-coffee.jpeg" alt="Ca Phe Sua Da"></a>
+								<div>
+									<h2><a href="featured.html">Ca Phe Sua Da (Vietnamese Iced Milk Coffee)</a></h2>
+									<p>
+										Dark-roasted Vietnamese Robusta coffee slowly brewed through a traditional metal Phin filter over sweetened condensed milk and poured over ice.
+									</p>
+								</div>
+							</li>
+							<li>
+								<a href="featured.html"><img src="images/sweet-che-dessert.jpeg" alt="Sweet Che Dessert"></a>
+								<div>
+									<h2><a href="featured.html">Che Ba Mau (Three-Color Sweet Dessert)</a></h2>
+									<p>
+										A refreshing layered dessert combining sweet red beans, creamy mung bean paste, pandan jelly, shaved ice, and rich coconut cream.
+									</p>
+								</div>
+							</li>
+							<li>
+								<a href="featured.html"><img src="images/fresh-spring-rolls.png" alt="Goi Cuon"></a>
+								<div>
+									<h2><a href="featured.html">Goi Cuon (Fresh Shrimp &amp; Pork Spring Rolls)</a></h2>
+									<p>
+										Delicate rice paper rolls packed with poached shrimp, sliced pork, rice vermicelli, and crisp mint leaves, served with rich hoisin-peanut dipping sauce.
+									</p>
+								</div>
+							</li>
+							<li>
+								<a href="featured.html"><img src="images/sugarcane-juice.webp" alt="Nuoc Mia"></a>
+								<div>
+									<h2><a href="featured.html">Nuoc Mia (Fresh Pressed Sugarcane Juice)</a></h2>
+									<p>
+										Naturally sweet, freshly pressed sugarcane juice infused with a squeeze of fragrant kumquat juice and served ice-cold on sunny afternoons.
+									</p>
+								</div>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- Right Sidebar -->
+		<div>
+			<div>
+				<h3>Cooking Video</h3>
+				<a href="videos.html">
+					<video width="220" height="145" muted loop autoplay playsinline style="object-fit: cover; border-radius: 4px; display: block;">
+						<source src="images/fresh-herbs-prep.mp4" type="video/mp4">
+					</video>
+				</a>
+				<span><a href="videos.html">Crispy Banh Xeo Preparation</a></span>
+			</div>
+
+			<div>
+				<h3>Signature Dishes</h3>
+				<ul id="featured">
+					<li>
+						<a href="featured.html"><img src="images/grilled-pork.jpg" alt="Grilled Pork" width="80" height="80" style="object-fit: cover;"></a>
+						<div>
+							<h2><a href="featured.html">Grilled Pork</a></h2>
+							<span>Charcoal-marinated lemongrass pork</span>
+						</div>
+					</li>
+					<li>
+						<a href="featured.html"><img src="images/vietnamese-feast.jpg" alt="Vietnamese Feast" width="80" height="80" style="object-fit: cover;"></a>
+						<div>
+							<h2><a href="featured.html">Family Feast</a></h2>
+							<span>Traditional Vietnamese tray</span>
+						</div>
+					</li>
+					<li>
+						<a href="featured.html"><img src="images/hanoi-bun-cha.jpg" alt="Hanoi Bun Cha" width="80" height="80" style="object-fit: cover;"></a>
+						<div>
+							<h2><a href="featured.html">Hanoi Bun Cha</a></h2>
+							<span>Smoky grilled pork &amp; noodles</span>
+						</div>
+					</li>
+				</ul>
+			</div>
+
+			<div>
+				<h3>Culinary Stories</h3>
+				<ul id="blog">
+					<li>
+						<h2><a href="blog.html">The Magic of Vietnamese Street Food</a></h2>
+						<span class="date">Dec 1, 2026</span>
+						<p>
+							From bustling morning sidewalks in Hanoi to lively night markets in Saigon, plastic stools and steaming bowls bring strangers together.
+						</p>
+					</li>
+					<li>
+						<h2><a href="blog.html">Meaning of the Vietnamese Family Tray</a></h2>
+						<span class="date">Nov 24, 2026</span>
+						<p>
+							Steamed rice, savory braised meat, stir-fried greens, and clear soup placed in the center for everyone to share.
+						</p>
+					</li>
+				</ul>
+			</div>
+
+			<div style="background-color: #ffffff; padding: 12px; border-radius: 6px; border-left: 4px solid #2c5e4f; margin-top: 10px;">
+				<h3 style="margin-top: 0; color: #2c5e4f;">Project Creator</h3>
+				<p style="font-size: 12.5px; line-height: 1.55; color: #333333; margin: 6px 0 0 0;">
+					<strong>Pham Thu Huong</strong><br>
+					1st-Year Student (2026)<br>
+					Digital Business &amp; Innovation<br>
+					School of Economics, TIU<br>
+					<span style="color: #d84315; font-weight: bold;">Informatics &amp; Computing</span>
+				</p>
+			</div>
+		</div>
+	</div>
+
+	<!-- Footer Section -->
+	<div class="footer">
+		<div>
+			<p>
+				&copy; 2026 Taste of Vietnam | Student ID: <strong>26224555</strong> - <strong>Pham Thu Huong</strong> (Digital Business &amp; Innovation, TIU). All Rights Reserved.
+			</p>
+		</div>
+	</div>
+</body>
+</html> 
